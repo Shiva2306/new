@@ -1,0 +1,52 @@
+09/22/2025 03:41:08 PM: INFO: **** test_001_AccountRegistration started *** 
+09/22/2025 03:41:09 PM: INFO: Launching application
+09/22/2025 03:41:09 PM: INFO: clicking on MyAccount--> register
+09/22/2025 03:41:10 PM: INFO: Proving customer details for registration
+09/22/2025 03:41:12 PM: INFO: Account registration is passed..
+09/22/2025 03:41:12 PM: INFO: **** test_001_AccountRegistration finished *** 
+09/22/2025 04:30:17 PM: INFO: **** test_001_AccountRegistration started *** 
+09/22/2025 04:30:21 PM: INFO: Launching application
+09/22/2025 04:30:21 PM: INFO: clicking on MyAccount--> register
+09/22/2025 04:30:22 PM: INFO: Proving customer details for registration
+09/22/2025 04:30:24 PM: INFO: Account registration is passed..
+09/22/2025 04:30:24 PM: INFO: **** test_001_AccountRegistration finished *** 
+09/22/2025 04:30:57 PM: INFO: **** test_001_AccountRegistration started *** 
+09/22/2025 04:30:58 PM: INFO: Launching application
+09/22/2025 04:30:58 PM: INFO: clicking on MyAccount--> register
+09/22/2025 04:30:59 PM: INFO: Proving customer details for registration
+09/22/2025 04:31:10 PM: ERROR: Account registration is failed.
+09/22/2025 05:13:47 PM: INFO: **** test_001_AccountRegistration started *** 
+09/22/2025 05:13:49 PM: INFO: Launching application
+09/22/2025 05:13:49 PM: INFO: clicking on MyAccount--> register
+09/22/2025 05:13:50 PM: INFO: Proving customer details for registration
+09/22/2025 05:13:52 PM: INFO: Account registration is passed..
+09/22/2025 05:13:52 PM: INFO: **** test_001_AccountRegistration finished *** 
+09/22/2025 05:14:43 PM: INFO: **** test_001_AccountRegistration started *** 
+09/22/2025 05:14:45 PM: INFO: Launching application
+09/22/2025 05:14:45 PM: INFO: clicking on MyAccount--> register
+09/22/2025 05:14:45 PM: INFO: Proving customer details for registration
+09/22/2025 05:14:57 PM: ERROR: Account registration is failed.
+09/22/2025 05:18:13 PM: INFO: **** test_001_AccountRegistration started *** 
+09/22/2025 05:18:16 PM: INFO: Launching application
+09/22/2025 05:18:16 PM: INFO: clicking on MyAccount--> register
+09/22/2025 05:18:17 PM: INFO: Proving customer details for registration
+09/22/2025 05:18:19 PM: INFO: Account registration is passed..
+09/22/2025 05:18:19 PM: INFO: **** test_001_AccountRegistration finished *** 
+09/22/2025 05:35:08 PM: INFO: **** test_001_AccountRegistration started *** 
+09/22/2025 05:35:09 PM: INFO: Launching application
+09/22/2025 05:35:09 PM: INFO: clicking on MyAccount--> register
+09/22/2025 05:35:10 PM: INFO: Proving customer details for registration
+09/22/2025 05:35:12 PM: INFO: Account registration is passed..
+09/22/2025 05:35:12 PM: INFO: **** test_001_AccountRegistration finished *** 
+09/23/2025 04:10:02 PM: INFO: ******* Starting test_002_login **********
+09/23/2025 04:19:11 PM: INFO: **** Starting test_003_login_Datadriven *******
+09/23/2025 04:19:54 PM: INFO: **** Starting test_003_login_Datadriven *******
+09/23/2025 04:25:58 PM: INFO: **** Starting test_003_login_Datadriven *******
+09/23/2025 04:27:29 PM: INFO: **** Starting test_003_login_Datadriven *******
+09/23/2025 04:27:45 PM: INFO: ******* End of test_003_login_Datadriven **********
+09/23/2025 04:29:23 PM: INFO: ******* Starting test_002_login **********
+09/23/2025 04:29:24 PM: INFO: ******* End of test_002_login **********
+09/23/2025 04:29:34 PM: INFO: ******* Starting test_002_login **********
+09/23/2025 04:29:36 PM: INFO: ******* End of test_002_login **********
+09/23/2025 04:32:51 PM: INFO: **** Starting test_003_login_Datadriven *******
+09/23/2025 04:33:07 PM: INFO: ******* End of test_003_login_Datadriven **********
